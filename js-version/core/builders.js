@@ -12,7 +12,7 @@ export function addFolders(projectName) {
 }
 
 export function addLang(projectName, lang) {
-  makeDir(`${projectName}/src`);
+  addFolders
 
   if (lang === 'py') {
     makeFile(`${projectName}/src/main.py`);
