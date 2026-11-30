@@ -28,17 +28,16 @@ if (hasFolders) {
 }
 
 
-//
+//Files
 if (hasFiles) {
     builders.addFiles(projectName);
 }
 
-//
+//language
 if (isPy) {
     builders.addLang(projectName, 'py');
 }
 
-//
 if (isJs) {
     builders.addLang(projectName, 'js');
 }
