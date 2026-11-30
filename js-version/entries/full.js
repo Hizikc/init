@@ -7,7 +7,17 @@ const projectName = args.find(arg => !arg.startsWith('-')) || 'NoNameProject';
 //Добовление git
 const hasGit = args.includes('--git') || args.includes('-g');
 
+//Создание папок
+const hasFolders = args.includes('--directories') || args.includes('--dirs') || args.includes('-d');
+
+
 //git
 if (hasGit) {
     builders.addGit(projectName);
 }
+
+//folders
+if (hasFolders) {
+    builders.addFolders(projectName);
+}
+
