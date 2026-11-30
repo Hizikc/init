@@ -10,6 +10,8 @@ const hasGit = args.includes('--git') || args.includes('-g');
 //Создание папок
 const hasFolders = args.includes('--directories') || args.includes('--dirs') || args.includes('-d');
 
+//Создание файлов
+const hasFiles = args.includes('--files') || args.includes('-f');
 
 //git
 if (hasGit) {
@@ -19,5 +21,11 @@ if (hasGit) {
 //folders
 if (hasFolders) {
     builders.addFolders(projectName);
+}
+
+
+//
+if (hasFiles) {
+    builders.addFiles(projectName);
 }
 
