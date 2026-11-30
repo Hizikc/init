@@ -3,7 +3,8 @@ import * as action from './actions.js';
 
 export function addGit(projectName) {
     action.runCmd('git init', projectName);
-    action.makeFile(`${projectName}/.gitignore`)
+    action.makeFile(`${projectName}/.gitignore`);
+    action.runCmd('git branch -M main', projectName);
 }
 
 export function addFolders(projectName) {
