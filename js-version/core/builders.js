@@ -26,6 +26,7 @@ export function addLang(projectName, lang) {
 
   if (lang === 'js') {
     action.makeFile(`${projectName}/src/main.js`);
+    action.runCmd('npm init -y', projectName);
   }
 }
 
