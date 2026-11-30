@@ -13,6 +13,10 @@ const hasFolders = args.includes('--directories') || args.includes('--dirs') || 
 //Создание файлов
 const hasFiles = args.includes('--files') || args.includes('-f');
 
+//Языки
+const isPy = args.includes('--py');
+const isJs = args.includes('--js');
+
 //git
 if (hasGit) {
     builders.addGit(projectName);
@@ -29,3 +33,12 @@ if (hasFiles) {
     builders.addFiles(projectName);
 }
 
+//
+if (isPy) {
+    builders.addLang(projectName, 'py');
+}
+
+//
+if (isJs) {
+    builders.addLang(projectName, 'js');
+}
