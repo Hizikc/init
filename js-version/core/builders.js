@@ -9,6 +9,7 @@ export function addGit(projectName) {
 export function addFolders(projectName) {
     makeDir(path.join(projectName, 'src'));
     makeDir(path.join(projectName, 'assets'));
+    makeDir(path.join(projectName, 'config'));
 }
 
 export function addLang(projectName, lang) {
