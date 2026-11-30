@@ -13,6 +13,10 @@ export function addFolders(projectName) {
     action.makeDir(path.join(projectName, 'config'));
 }
 
+export function addFiles(projectName) {
+  action.makeFile(`${projectName}/README.md`);
+}
+
 export function addLang(projectName, lang) {
   addFolders(projectName);
 
