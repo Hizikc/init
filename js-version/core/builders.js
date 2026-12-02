@@ -22,6 +22,7 @@ export function addLang(projectName, lang) {
 
   if (lang === 'py') {
     action.makeFile(`${projectName}/src/main.py`);
+    action.runCmd('python -m venv .venv', projectName);
   }
 
   if (lang === 'js') {
